@@ -1,4 +1,5 @@
 * [WSPF's Interactive Map Page](http://wspf.org/interactive-map/)
 * [Customizing Google's InfoWindow](http://richsadventuresindevelopment.blogspot.com/2012/08/extending-google-maps-infowindow.html)
+* [Animated InfoBubble with TABS](http://google-maps-utility-library-v3.googlecode.com/svn/trunk/infobubble/examples/example.html)
 * [A way to 'spider-out' overlapping markers on map](http://blog.mackerron.com/2011/06/22/overlapping-marker-spiderfier/)
 * [Nice looking MOBILE FRIENDLY menu slider (for filtering options)](http://mmenu.frebsite.nl/examples.html)
